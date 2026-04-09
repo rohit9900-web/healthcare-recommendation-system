@@ -41,8 +41,7 @@ The final output of the project is an automated recommendation system that presc
 
 1. Install required dependencies:
 
-```bash
-pip install pandas scikit-learn
+`pip install pandas scikit-learn`
 
 2. Run the Project:
 Ensure blood.csv is placed in the root directory.
